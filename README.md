@@ -1,0 +1,1 @@
+3D edition. Open index.html in a browser or deploy this folder as a static site on Vercel (Other preset). CSS 3D transforms, no external dependencies. Project links are inherited and not live verified. Resume is included; review personal details before publishing.
